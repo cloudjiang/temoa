@@ -25,6 +25,7 @@ received this license file.  If not, see <http://www.gnu.org/licenses/>.
 # or 
 # $ python temoa.py path/to/dat/file
 
+import utils.session
 from temoa_model import *
 
 runModel()
